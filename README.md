@@ -26,3 +26,7 @@ Both can be used on their own. Usage is at the top of each file.
 ## Credits
 
 The rules come from the video series "How to unslop your UI" by [@gkurttech](https://x.com/gkurttech). The source of each one is in [references/sources.md](references/sources.md). Exceptions, workflow and scripts were added here. This project is not affiliated with the author.
+
+## License
+
+[MIT](LICENSE)
